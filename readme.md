@@ -40,15 +40,33 @@ Proje genel olarak şu aşamalardan oluşmaktadır:
 
 ## 5. Projenin Çalıştırılması
 
-Öncelikle Python kurulmalıdır.
+Projenin çalıştırılabilmesi için Python kurulu olmalıdır.
 
-Gerekli kütüphaneleri yüklemek için:
+### 5.1 Gerekli Kütüphanelerin Kurulması
+
+Terminalde proje klasörüne girildikten sonra:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-Arayüz dosyası üzerinden uygulama başlatılır.
+### 5.2 Uygulamanın Başlatılması
+
+Gerekli kütüphaneler kurulduktan sonra:
+
+```bash
+python -m streamlit run arayuz.py
+```
+
+komutu çalıştırılır.
+
+Uygulama tarayıcıda açılır.
+
+### 5.3 Araç Fiyatı Tahmini
+
+Kullanıcı, araç özelliklerini uygulamaya girerek
+eğitilmiş makine öğrenmesi modeli üzerinden
+tahmini araç fiyatını görüntüleyebilir.
 
 ## 6. Projenin Amacı ve Kullanım Alanları
 
